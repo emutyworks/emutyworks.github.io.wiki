@@ -1,3 +1,5 @@
+Retroflag is the manufacturer focus on retro case for Raspberry pi series, retro game controller.
+
 * Retroflag GPi CASE  
 Game Boy inspired Raspberry Pi case. Compatible with Raspberry Pi ZERO, ZERO W.  
 http://retroflag.com/GPi-CASE.html
