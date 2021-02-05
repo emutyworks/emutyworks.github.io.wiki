@@ -8,3 +8,5 @@ https://www.lexaloffle.com/pico-8.php
 https://pico-8.fandom.com/wiki/Pico-8_Wikia
 * Build a Retro game with PICO-8 for Raspberry Pi  
 https://magpi.raspberrypi.org/articles/build-retro-game-pico-8-raspberry-pi
+* PICO-8 in Sublime Text 2  
+https://gist.github.com/Bananattack/e602ac4b796e5f529d96
