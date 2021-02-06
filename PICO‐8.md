@@ -10,6 +10,8 @@ Game development while learning PICO-8 step by step.
 ## Documents
 * Pico-8 Wiki  
 https://pico-8.fandom.com/wiki/Pico-8_Wikia
+* 2D collision detection  
+https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection
 ### API
 * Pico-8 API Cheatsheet  
 https://iiviigames.github.io/pico8-api/
