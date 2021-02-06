@@ -2,12 +2,17 @@ PICO-8 is a fantasy console for making, sharing and playing tiny games and other
 
 * Official  
 https://www.lexaloffle.com/pico-8.php
+
+## Documents
 * Pico-8 Wiki  
 https://pico-8.fandom.com/wiki/Pico-8_Wikia
-* Build a Retro game with PICO-8 for Raspberry Pi  
-https://magpi.raspberrypi.org/articles/build-retro-game-pico-8-raspberry-pi
+### API
+* Pico-8 API Cheatsheet  
+https://iiviigames.github.io/pico8-api/
+* API Reference  
+https://pico-8.fandom.com/wiki/APIReference
 
-### Development tools
+## Development tools
 * pico8vscodeeditor  
 https://marketplace.visualstudio.com/items?itemName=Grumpydev.pico8vscodeeditor
 * PICO-8 in Sublime Text 2  
