@@ -3,7 +3,7 @@ PICO-8 is a fantasy console for making, sharing and playing tiny games and other
 * [Official](https://www.lexaloffle.com/pico-8.php)
 
 ## My Project
-* [Learning PICO-8](https://github.com/emutyworks/Learning-PICO-8/wiki) 
+* [Learning PICO-8](https://github.com/emutyworks/Learning-PICO-8/wiki)  
 Game development while learning PICO-8 step by step.
 
 ## Documents
