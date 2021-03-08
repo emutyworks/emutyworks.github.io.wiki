@@ -18,4 +18,5 @@ Game development while learning PICO-8 step by step.
 * [PICO-8 in Sublime Text 2](https://gist.github.com/Bananattack/e602ac4b796e5f529d96)
 
 ## Retroflag
-* [PICOPi Working on Retroflag GPi Case](https://www.lexaloffle.com/bbs/?tid=35926)
+* [PICOPi Working on Retroflag GPi Case](https://www.lexaloffle.com/bbs/?tid=35926)  
+Running PICOPi on the Retroflag GPi case.
