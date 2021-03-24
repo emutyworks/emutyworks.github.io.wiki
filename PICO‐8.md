@@ -11,7 +11,7 @@ PICO-8 is a fantasy console for making, sharing and playing tiny games and other
 * [Pico-8 API Cheatsheet](https://iiviigames.github.io/pico8-api/)
 * [API Reference](https://pico-8.fandom.com/wiki/APIReference)
 
-## Development tools
+## Development Tools
 * [pico8vscodeeditor](https://marketplace.visualstudio.com/items?itemName=Grumpydev.pico8vscodeeditor)
 * [PICO-8 in Sublime Text 2](https://gist.github.com/Bananattack/e602ac4b796e5f529d96)
 
