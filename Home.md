@@ -1,4 +1,4 @@
-Welcome to the emutyworks.github.io wiki!
+Welcome to the emutyworks wiki!
 
 ## My project
 * [Learning PICO-8](https://github.com/emutyworks/Learning-PICO-8/wiki)  
