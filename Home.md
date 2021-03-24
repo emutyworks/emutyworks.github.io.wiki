@@ -15,7 +15,7 @@ LÖVE is a framework for making 2D games in the Lua programming language.
 ## Game Console/Controller
 * [[Arduboy]]  
 The Arduboy is a handheld game console with open source software, based on the Arduino hardware platform.
-* [[Retroflag]] 
+* [[Retroflag]]  
 Retroflag is the manufacturer focus on retro case for Raspberry pi series, retro game controller.
 * [[GamePi20]]  
 GamePi20, Mini Video Game Console Based on Raspberry Pi Zero. 
