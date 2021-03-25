@@ -6,7 +6,7 @@ Game development while learning PICO-8 step by step.
 * [Arduboy Web-based bitmap editor](https://emutyworks.github.io/BitmapEditor/)
 * [8x8 dot Japanese font for Arduboy](https://github.com/emutyworks/8x8DotJPFont)
 
-## Game Engine
+## Game Engine/Framework 
 * [[PICO‐8]]  
 PICO-8 is a fantasy console for making, sharing and playing tiny games and other computer programs.
 * [[LÖVE]]  
