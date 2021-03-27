@@ -18,16 +18,15 @@ https://www.balena.io/etcher/
 https://howchoo.com/g/ote0ywmzywj/how-to-enable-ssh-on-raspbian-without-a-screen  
 
 ```
-$ cd boot
-$ touch ssh *Create empty file.
+[/boot/ssh]
+*Create empty file.
 ```
 
 4. Create the "wpa_supplicant.conf" file to the boot folder.  
 https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet  
 
 ```
-$ cd boot
-$ vi wpa_supplicant.conf
+[/boot/wpa_supplicant.conf]
 -------------
 country=US # Your 2-digit country code
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
@@ -43,8 +42,7 @@ network={
 6. Connect to Raspberry Pi with ssh.
 7. Expand filesystem.
 ```
-$ sudo su -
-# raspi-config --expand-rootfs
+$ sudo raspi-config --expand-rootfs
 ```
 
 ## Assembly
