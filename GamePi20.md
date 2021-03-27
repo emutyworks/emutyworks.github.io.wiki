@@ -2,5 +2,51 @@ GamePi20, Mini Video Game Console Based on Raspberry Pi Zero.
 
 * [Official](https://www.waveshare.com/gamepi20.htm)
 * [GamePi20 Wiki](https://www.waveshare.com/wiki/GamePi20)
-* How To Build The GamePi20  
-[![How To Build The GamePi20](https://img.youtube.com/vi/VWo0SdAvivg/0.jpg)](https://www.youtube.com/watch?v=VWo0SdAvivg)
+
+# How to use GamePi20
+## Install RetroPie
+
+1. Get Raspberry Pi Zero W.  
+https://www.raspberrypi.org/products/raspberry-pi-zero-w/  
+*The Raspberry Pi Zero W extends the Pi Zero family and comes with added wireless LAN and Bluetooth connectivity.
+
+2. Download "Pre-configured Images: Retropie v4.7.1" and write microSD.  
+https://www.waveshare.com/wiki/GamePi20  
+https://www.balena.io/etcher/
+
+3. Create the "ssh" file to the boot folder.  
+https://howchoo.com/g/ote0ywmzywj/how-to-enable-ssh-on-raspbian-without-a-screen  
+
+```
+$ cd boot
+$ touch ssh *Create empty file.
+```
+
+4. Create the "wpa_supplicant.conf" file to the boot folder.  
+https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet  
+
+```
+$ cd boot
+$ vi wpa_supplicant.conf
+-------------
+country=US # Your 2-digit country code
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+network={
+    ssid="xxxxxxxxxx"
+    psk="xxxxxxxxxx"
+    key_mgmt=WPA-PSK
+}
+-------------
+```
+
+5. Insert the SD card and boot Raspberry Pi.
+6. Connect to Raspberry Pi with ssh.
+7. Expand filesystem.
+```
+$ sudo su -
+# raspi-config --expand-rootfs
+```
+
+## Assembly
+* [GamePi20 Assembly](https://www.waveshare.com/wiki/GamePi20_Assembly)
+* [How To Build The GamePi20(YouTube)](https://www.youtube.com/watch?v=VWo0SdAvivg)  
