@@ -47,4 +47,4 @@ $ sudo raspi-config --expand-rootfs
 
 ## Assembly
 * [GamePi20 Assembly](https://www.waveshare.com/wiki/GamePi20_Assembly)
-* [How To Build The GamePi20(YouTube)](https://www.youtube.com/watch?v=VWo0SdAvivg)  
+* [How To Build The GamePi20(YouTube)](https://www.youtube.com/watch?v=VWo0SdAvivg&t=300s)  
