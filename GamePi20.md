@@ -8,7 +8,8 @@ GamePi20, Mini Video Game Console Based on Raspberry Pi Zero.
 
 1. Get Raspberry Pi Zero W.  
 https://www.raspberrypi.org/products/raspberry-pi-zero-w/  
-*The Raspberry Pi Zero W extends the Pi Zero family and comes with added wireless LAN and Bluetooth connectivity.
+*The Raspberry Pi Zero W extends the Pi Zero family and comes with added wireless LAN and Bluetooth connectivity.  
+*[Requires 40-pin GPIO header.](http://linuxgizmos.com/raspberry-pi-zero-wh-adds-40-pin-gpio-header-to-zero-w/)
 
 2. Download "Pre-configured Images: Retropie v4.7.1" and write microSD.  
 https://www.waveshare.com/wiki/GamePi20  
