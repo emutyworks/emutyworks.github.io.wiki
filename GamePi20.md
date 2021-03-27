@@ -3,7 +3,7 @@ GamePi20, Mini Video Game Console Based on Raspberry Pi Zero.
 * [Official](https://www.waveshare.com/gamepi20.htm)
 * [GamePi20 Wiki](https://www.waveshare.com/wiki/GamePi20)
 
-<a href="https://pbs.twimg.com/media/ExahiYSVIAM357K?format=jpg&name=small"><img src="https://pbs.twimg.com/media/ExahiYSVIAM357K?format=jpg&name=small" height="320"></a>  
+<a href="https://twitter.com/emutyworks/status/1375465272119717888"><img src="https://pbs.twimg.com/media/ExahiYSVIAM357K?format=jpg&name=small" height="320"></a>  
 
 # How to setup
 ## Install RetroPie
