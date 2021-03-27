@@ -6,17 +6,15 @@ GamePi20, Mini Video Game Console Based on Raspberry Pi Zero.
 # How to setup
 ## Install RetroPie
 
-1. Get Raspberry Pi Zero W.  
-https://www.raspberrypi.org/products/raspberry-pi-zero-w/  
+1. Get [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/).  
 *The Raspberry Pi Zero W extends the Pi Zero family and comes with added wireless LAN and Bluetooth connectivity.  
-*[Requires 40-pin GPIO header.](http://linuxgizmos.com/raspberry-pi-zero-wh-adds-40-pin-gpio-header-to-zero-w/)
+*[Requires 40-pin GPIO header](http://linuxgizmos.com/raspberry-pi-zero-wh-adds-40-pin-gpio-header-to-zero-w/).
 
-2. Download "Pre-configured Images: Retropie v4.7.1" and write microSD.  
-https://www.waveshare.com/wiki/GamePi20  
-https://www.balena.io/etcher/
+2. Download [Pre-configured Images: Retropie v4.7.1](https://www.waveshare.com/wiki/GamePi20) and write microSD.  
+[balenaEtcher - Flash OS images to SD cards & USB drives](https://www.balena.io/etcher/)
 
 3. Create the "ssh" file to the boot folder.  
-https://howchoo.com/g/ote0ywmzywj/how-to-enable-ssh-on-raspbian-without-a-screen  
+[How to Enable SSH on Raspberry Pi OS Without a Screen](https://howchoo.com/g/ote0ywmzywj/how-to-enable-ssh-on-raspbian-without-a-screen)  
 
 ```
 [/boot/ssh]
@@ -24,7 +22,7 @@ https://howchoo.com/g/ote0ywmzywj/how-to-enable-ssh-on-raspbian-without-a-screen
 ```
 
 4. Create the "wpa_supplicant.conf" file to the boot folder.  
-https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet  
+[How to Set up WiFi on Your Raspberry Pi Without a Monitor (Headless)](https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet)  
 
 ```
 [/boot/wpa_supplicant.conf]
