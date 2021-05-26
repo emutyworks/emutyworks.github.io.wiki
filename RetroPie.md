@@ -1,7 +1,10 @@
 RetroPie allows you to turn your Raspberry Pi, ODroid C1/C2, or PC into a retro-gaming machine. 
 
 * [Official](https://retropie.org.uk/)
+
+## Documents
 * [RetroPie Docs](https://retropie.org.uk/docs/)
+* [[Guide] Retroarch, system, emulator, core, and rom config files!](https://retropie.org.uk/forum/topic/22816/guide-retroarch-system-emulator-core-and-rom-config-files)
 
 ## Launch Game Boy emulator
 * [First Installation](https://retropie.org.uk/docs/First-Installation/)
@@ -20,6 +23,10 @@ RetroPie allows you to turn your Raspberry Pi, ODroid C1/C2, or PC into a retro-
 [Retroflag GPi CASE](https://github.com/emutyworks/emutyworks.github.io/wiki/Retroflag)
 
 ## Memo
+* Game Boy Emulator setting
+```
+/opt/retropie/configs/gb
+```
 * Bluetooth
 ```
 bluetoothctl
