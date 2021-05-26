@@ -9,7 +9,7 @@ RetroPie allows you to turn your Raspberry Pi, ODroid C1/C2, or PC into a retro-
 ```
 1. Uploading ROM file.
 /home/pi/RetroPie/roms/gb
-*If the ROM file does not exist in this folder, the emulator will not appear in the menu.
+*If ROM file does not exist in this folder, Emulator will not appear in the menu.
 
 2. Restart EmulationStation.
 
