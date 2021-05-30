@@ -29,9 +29,12 @@ RetroPie allows you to turn your Raspberry Pi, ODroid C1/C2, or PC into a retro-
 ```
 * Bluetooth
 ```
+apt-get install -y bluetooth pi-bluetooth blueman
+
 bluetoothctl
 scan on
 scan off
 pair <mac address>
+connect <mac address>
 trust <mac address> 
 ```
