@@ -3,6 +3,7 @@ PicoSystem is a pocket sized handheld games console, built around Raspberry Pi's
 * [Shop](https://shop.pimoroni.com/products/picosystem)
 
 ## Resources
+* [RP2040 Datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf)
 * [pico-bootrom](https://github.com/raspberrypi/pico-bootrom)
 
 ## Documents
