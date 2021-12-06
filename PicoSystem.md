@@ -20,6 +20,19 @@ I finally got my hands on a Raspberry Pi Pico, and I wrote an assembly program f
 ## Books
 * [RP2040 Assembly Language Programming: ARM Cortex-M0+ on the Raspberry Pi Pico](https://www.amazon.com/dp/B09KKL8VXQ/) | [Sample Code](https://github.com/Apress/RP2040-Assembly-Language-Programming)
 
-## Software Development (C/C++)
+# Software Development (C/C++)
 * [How to blink an LED with Raspberry Pi Pico in C](https://www.raspberrypi.com/news/how-to-blink-an-led-with-raspberry-pi-pico-in-c/)
 * [The C/C++ SDK](https://www.raspberrypi.com/documentation/microcontrollers/c_sdk.html)
+
+## SDK Setup
+```
+*I built on Ubuntu on WSL2
+# mkdir src
+# cd src
+# export SKIP_VSCODE=1
+# export SKIP_UART=1
+# apt update
+# wget -O pico_setup.sh https://rptl.io/pico-setup-script
+# chmod +x pico_setup.sh
+# ./pico_setup.sh
+```
