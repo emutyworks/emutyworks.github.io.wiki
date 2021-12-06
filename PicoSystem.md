@@ -10,4 +10,5 @@ PicoSystem is a pocket sized handheld games console, built around Raspberry Pi's
 * [Assembly Language on the Raspberry Pi Pico](https://smist08.wordpress.com/2021/04/16/assembly-language-on-the-raspberry-pi-pico/)
 
 ## Books
-* [RP2040 Assembly Language Programming: ARM Cortex-M0+ on the Raspberry Pi Pico](https://www.amazon.com/dp/B09KKL8VXQ/)
+* [RP2040 Assembly Language Programming: ARM Cortex-M0+ on the Raspberry Pi Pico](https://www.amazon.com/dp/B09KKL8VXQ/)  
+Learn to program the Raspberry Pi Pico’s dual ARM Cortex M0+ CPUs in Assembly Language.  The Pico contains a customer System on a Chip (SoC) called the RP2040, making it the Foundation’s first entry into the low-cost microcontroller market. The RP2040 contains a wealth of coprocessors for performing arithmetic as well as performing specialized I/O functionality. This book will show you how these CPUs work from a low level, easy-to-learn perspective.    
