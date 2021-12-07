@@ -27,12 +27,16 @@ I finally got my hands on a Raspberry Pi Pico, and I wrote an assembly program f
 ## SDK Setup
 ```
 *I built on Ubuntu on WSL2
-# mkdir src
-# cd src
-# export SKIP_VSCODE=1
-# export SKIP_UART=1
-# apt update
-# wget -O pico_setup.sh https://rptl.io/pico-setup-script
-# chmod +x pico_setup.sh
-# ./pico_setup.sh
+$ mkdir pico
+$ cd pico
+$ export SKIP_VSCODE=1
+$ export SKIP_UART=1
+$ sudo apt update
+$ wget -O pico_setup.sh https://rptl.io/pico-setup-script
+$ chmod +x pico_setup.sh
+$ ./pico_setup.sh
+
+- "CMake Error at examples/breakout_bme688/bme688_parallel.cmake:3"
+https://github.com/pimoroni/pimoroni-pico/issues/189
+$ git submodule update --init
 ```
