@@ -2,7 +2,7 @@ Welcome to the emutyworks wiki!
 
 ## My Project
 * [Learning Raspberry Pi Pico](https://github.com/emutyworks/LearningRaspberryPiPico/wiki)  
-Learning Raspberry Pi Pico programming step by step.
+Learning Raspberry Pi Pico C++ programming step by step.
 * [Learning GB Programming](https://github.com/emutyworks/Learning-GB-Programming/wiki)   
 Learning Game Boy programming step by step.
 * [Learning PICO-8](https://github.com/emutyworks/Learning-PICO-8/wiki)  
