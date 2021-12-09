@@ -2,6 +2,10 @@ PicoSystem is a pocket sized handheld games console, built around Raspberry Pi's
 
 * [Shop](https://shop.pimoroni.com/products/picosystem)
 
+## My Project
+* [Learning Raspberry Pi Pico](https://github.com/emutyworks/LearningRaspberryPiPico/wiki)  
+Learning Raspberry Pi Pico programming step by step.
+
 ## Resources
 * [PicoSystem libraries and examples](https://github.com/pimoroni/picosystem)
 
