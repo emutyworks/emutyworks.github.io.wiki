@@ -9,6 +9,9 @@ Learning Raspberry Pi Pico programming step by step.
 ## Resources
 * [PicoSystem libraries and examples](https://github.com/pimoroni/picosystem)
 
+## Game engine
+* [32blit + Pico SDK](https://github.com/32blit/32blit-sdk/blob/master/docs/pico.md)
+
 ## Documents
 * [Getting started with PicoSystem and C++](https://learn.pimoroni.com/article/getting-started-with-picosystem-and-c++)
 * [Program games on the Pimoroni PicoSystem](https://blog.smittytone.net/2021/11/29/program-games-on-the-pimoroni-picosystem/)  
