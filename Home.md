@@ -1,11 +1,15 @@
 Welcome to the emutyworks wiki!
 
 ## My Project
+* [Learning PicoSystem](https://github.com/emutyworks/LearningPicoSystem/wiki)  
+Learning PicoSystem game development step by step.
 * [Learning Raspberry Pi Pico](https://github.com/emutyworks/LearningRaspberryPiPico/wiki)  
 Learning Raspberry Pi Pico C++ programming step by step.
 * [Learning GB Programming](https://github.com/emutyworks/Learning-GB-Programming/wiki)   
 Learning Game Boy programming step by step.
 * [Learning PICO-8](https://github.com/emutyworks/Learning-PICO-8/wiki)  
 Game development while learning PICO-8 step by step.
-* [Arduboy Web-based bitmap editor](https://emutyworks.github.io/BitmapEditor/)
-* [8x8 dot Japanese font for Arduboy](https://github.com/emutyworks/8x8DotJPFont)
+* [Arduboy Web-based bitmap editor](https://emutyworks.github.io/BitmapEditor/)  
+Arduboy Web-based bitmap editor.
+* [8x8 dot Japanese font for Arduboy](https://github.com/emutyworks/8x8DotJPFont)  
+8x8 dot 日本語フォント (8x8 dot Japanese font for Arduboy)
