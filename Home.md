@@ -2,7 +2,7 @@ Welcome to the emutyworks wiki!
 
 ## My Project
 * [Learning GB Programming](https://github.com/emutyworks/Learning-GB-Programming/wiki)   
-Learning Game Boy programming step by step.
+Learning Game Boy programming step by step. Let's start game programming with Assembly language! :D
 * [Learning PICO-8](https://github.com/emutyworks/Learning-PICO-8/wiki)  
 Game development while learning PICO-8 step by step.
 * [Arduboy Web-based bitmap editor](https://emutyworks.github.io/BitmapEditor/)  
