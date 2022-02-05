@@ -2,11 +2,11 @@ Welcome to the emutyworks wiki!
 
 ## Main Project
 * [Learning GB Programming: Car Game](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game)  
-This is a game for Game Boy Color that I am currently developing in Assembler. :D
+This is a game for Game Boy Color that I am currently developing in Assembler.
 
 ## My Project
 * [Learning GB Programming](https://github.com/emutyworks/Learning-GB-Programming/wiki)   
-Learning Game Boy programming step by step. Let's start game programming with Assembly language! :D
+Learning Game Boy programming step by step. Let's start game programming with Assembly language.
 * [Learning PICO-8](https://github.com/emutyworks/Learning-PICO-8/wiki)  
 Game development while learning PICO-8 step by step.
 * [Arduboy Web-based bitmap editor](https://emutyworks.github.io/BitmapEditor/)  
