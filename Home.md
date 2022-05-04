@@ -1,6 +1,8 @@
 Welcome to the emutyworks wiki!
 
 ## Main Project
+* [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor)  
+Editor to create Sprite/Tile data for Game Boy.
 * [Learning GB Programming: Car Game](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game)  
 This is a game for Game Boy Color that I am currently developing in Assembler.
 
