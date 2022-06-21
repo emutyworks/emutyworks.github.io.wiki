@@ -13,4 +13,3 @@ I started assembling DevTerm R-01 :D
 Assembly completed :D  
 <a target="_blank" href="https://twitter.com/emutyworks/status/1537921391299018752"><img src="https://pbs.twimg.com/media/FVfLWsPaAAAUdtP?format=jpg&name=small" width="400"></a>  
 <a target="_blank" href="https://twitter.com/emutyworks/status/1538099007574056960"><img src="https://pbs.twimg.com/media/FVhsyN5UsAAYRLi?format=jpg&name=small" width="400"></a>  
-
