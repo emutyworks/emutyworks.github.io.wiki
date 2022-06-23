@@ -21,4 +21,5 @@ I started assembling DevTerm R-01 :D
 <a target="_blank" href="https://twitter.com/emutyworks/status/1537903924812054529"><img src="https://pbs.twimg.com/media/FVe7d7QaIAEnhWs?format=jpg&name=small" width="400"></a>  
 Assembly completed :D  
 <a target="_blank" href="https://twitter.com/emutyworks/status/1537921391299018752"><img src="https://pbs.twimg.com/media/FVfLWsPaAAAUdtP?format=jpg&name=small" width="400"></a>  
+<a target="_blank" href="https://twitter.com/emutyworks/status/1539912027610554375"><img src="https://pbs.twimg.com/media/FV7dV0UUAAAAojG?format=jpg&name=small" width="400"></a>  
 <a target="_blank" href="https://twitter.com/emutyworks/status/1538099007574056960"><img src="https://pbs.twimg.com/media/FVhsyN5UsAAYRLi?format=jpg&name=small" width="400"></a>  
