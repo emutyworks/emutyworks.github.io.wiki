@@ -11,6 +11,9 @@ Flash OS images to SD cards & USB drives, safely and easily.
 * [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)  
 A Windows tool for writing images to USB sticks or SD/CF cards.
 
+## Create DevTerm R01 OS image from scratch
+https://github.com/clockworkpi/DevTerm/wiki/Create-DevTerm-R01-OS-image-from-scratch
+
 ## Assembly
 <a target="_blank" href="https://twitter.com/emutyworks/status/1535428526735650816"><img src="https://pbs.twimg.com/media/FU7v9KPVUAEE0Aq?format=jpg&name=small" width="400"></a>  
 I started assembling DevTerm R-01 :D  
