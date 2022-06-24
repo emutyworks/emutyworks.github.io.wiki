@@ -12,7 +12,8 @@ Flash OS images to SD cards & USB drives, safely and easily.
 A Windows tool for writing images to USB sticks or SD/CF cards.
 
 ## Create DevTerm R01 OS image from scratch
-https://github.com/clockworkpi/DevTerm/wiki/Create-DevTerm-R01-OS-image-from-scratch
+https://github.com/clockworkpi/DevTerm/wiki/Create-DevTerm-R01-OS-image-from-scratch  
+https://fedoraproject.org/wiki/Architectures/RISC-V/Allwinner
 
 ## Assembly
 <a target="_blank" href="https://twitter.com/emutyworks/status/1535428526735650816"><img src="https://pbs.twimg.com/media/FU7v9KPVUAEE0Aq?format=jpg&name=small" width="400"></a>  
