@@ -8,13 +8,10 @@ DevTerm R-01: The world's first 64-bit RISC-V portable terminal.
 ## Create OS image from scratch
 * [Create DevTerm R01 OS image from scratch](https://github.com/clockworkpi/DevTerm/wiki/Create-DevTerm-R01-OS-image-from-scratch)
 * [Architectures/RISC-V/Allwinner](https://fedoraproject.org/wiki/Architectures/RISC-V/Allwinner)
-* [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)   
-[Ubuntu 20.04.4 LTS](https://apps.microsoft.com/store/detail/ubuntu-20044-lts/9MTTCL66CPXJ)
 
 ```
 **This is not yet complete. I will update soon.
 
-- Installing WSL2 and Ubuntu.
 - Prepare
 $ sudo apt update
 $ sudo apt install gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu
