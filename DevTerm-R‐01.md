@@ -67,7 +67,7 @@ file = u-boot.bin
 addr = 0x4a000000
 ----------
 $ cp ../opensbi/build/platform/generic/firmware/fw_dynamic.bin .
-$ tools/mkimage -T sunxi_toc1 -d toc1.cfg  u-boot.toc1
+$ tools/mkimage -T sunxi_toc1 -d toc1.cfg u-boot.toc1
 
 - Flash u-boot.toc1 to SD card
 $ sudo dd if=u-boot.toc1 of=/dev/sdc1 bs=512 seek=32800
