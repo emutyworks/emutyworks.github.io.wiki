@@ -11,6 +11,7 @@
 $ sudo apt update
 $ sudo apt install gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu
 $ sudo apt install qemu-user-static
+$ sudo apt install make
 $ sudo apt install build-essential
 $ sudo apt install bison flex
 $ sudo apt install libncurses5-dev libncursesw5-dev
@@ -78,8 +79,34 @@ disk.img3  *     319488  1320959  1001472  489M 83 Linux
 disk.img4       1320960 33554431 32233472 15.4G 83 Linux
 ----------
 
-$ sudo losetup --show -f -P disk.img #/dev/loop3
-$ sudo mkfs.vfat /dev/loop3p2
-$ sudo mkfs.ext4 /dev/loop3p3
-$ sudo mkfs.ext4 /dev/loop3p4
+$ sudo losetup --show -f -P disk.img
+----------
+/dev/loop6
+----------
+$ sudo mkfs.vfat /dev/loop6p2
+$ sudo mkfs.ext4 /dev/loop6p3
+$ sudo mkfs.ext4 /dev/loop6p4
+
+- Download this file
+ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2
+https://mega.nz/file/IQFlWZKL#_ERlz3GXoUgxsIoaLHK8oQ2A6SNFcHhZpS2tF3N6RaQ
+ubuntu_2104_devterm_d1_boot.tar.bz2
+https://mega.nz/file/NEsV1SRQ#FexV7wJhiUQKLcfBol4bB5m8UsX1O5qWet8geONclY4
+ubuntu_2104_devterm_d1_EFI.tar.bz2
+https://mega.nz/file/kNUBRBIB#NsPzKTDWbfBSTth7-eVz9gPjeaEdYnP7PfuYGz28cOk
+
+- Make alpha os image
+$ sudo losetup --show -f -P disk.img
+----------
+/dev/loop8
+----------
+$ mkdir -p /mnt/p2 /mnt/p3 /mnt/p4
+$ sudo mount /dev/loop8p2 /mnt/p2
+$ sudo mount /dev/loop8p3 /mnt/p3
+$ sudo mount /dev/loop8p4 /mnt/p4
+$ sudo tar xpjfv  ubuntu_2104_devterm_d1_EFI.tar.bz2 -C /mnt/p2
+$ sudo tar xpjfv  ubuntu_2104_devterm_d1_boot.tar.bz2  -C /mnt/p3
+$ sudo tar xpjfv ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2  -C /mnt/p4
+
+
 ```
