@@ -72,6 +72,23 @@ $ tools/mkimage -T sunxi_toc1 -d toc1.cfg  u-boot.toc1
 - Flash u-boot.toc1 to SD card
 $ sudo dd if=u-boot.toc1 of=/dev/sdc1 bs=512 seek=32800
 $ popd
+
+- Create disk image file
+$ MEGA=16777216
+$ dd if=/dev/zero bs=$MEGA count=1024 of=disk.img
+$ echo -e "o\nn\np\n2\n69632\n319487\nn\np\n3\n319488\n1320959\nn\np\n4\n1320960\n\n\nt\n2\nc\na\n3\n\nw" | fdisk disk.img
+$ fdisk -l disk.img
+----------
+Device     Boot   Start      End  Sectors  Size Id Type
+disk.img2         69632   319487   249856  122M  c W95 FAT32 (LBA)
+disk.img3  *     319488  1320959  1001472  489M 83 Linux
+disk.img4       1320960 33554431 32233472 15.4G 83 Linux
+----------
+
+$ sudo losetup --show -f -P disk.img #/dev/loop3
+$ sudo mkfs.vfat /dev/loop3p2
+$ sudo mkfs.ext4 /dev/loop3p3
+$ sudo mkfs.ext4 /dev/loop3p4
 ```
 
 ## Assembly
