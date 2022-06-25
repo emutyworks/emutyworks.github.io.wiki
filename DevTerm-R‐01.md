@@ -8,7 +8,6 @@ DevTerm R-01: The world's first 64-bit RISC-V portable terminal.
 ## Create OS image from scratch
 * [Create DevTerm R01 OS image from scratch](https://github.com/clockworkpi/DevTerm/wiki/Create-DevTerm-R01-OS-image-from-scratch)
 * [Architectures/RISC-V/Allwinner](https://fedoraproject.org/wiki/Architectures/RISC-V/Allwinner)
-
 ```
 **This is not yet complete. I will update soon.
 
@@ -16,7 +15,8 @@ DevTerm R-01: The world's first 64-bit RISC-V portable terminal.
 $ sudo apt update
 $ sudo apt install gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu
 $ sudo apt install qemu-user-static
-$ sudo apt install flex
+$ sudo apt install build-essential
+$ sudo apt install bison flex
 $ sudo apt install libncurses5-dev libncursesw5-dev
 $ sudo apt install swig
 $ sudo apt install python3-dev libssl-dev
@@ -26,10 +26,11 @@ $ git clone https://github.com/smaeul/sun20i_d1_spl
 $ pushd sun20i_d1_spl
 $ git checkout origin/mainline
 $ make CROSS_COMPILE=riscv64-linux-gnu- p=sun20iw1p1 mmc
-$ popd
 
-$ pushd sun20i_d1_spl
-$ sudo dd if=nboot/boot0_sdcard_sun20iw1p1.bin of=/dev/sdX bs=512 seek=16
+- Flash to SD card
+$ sudo fdisk -l
+$ sudo dd if=nboot/boot0_sdcard_sun20iw1p1.bin of=/dev/sdc1 bs=512 seek=16
+$ popd
 
 - OpenSBI
 $ git clone https://github.com/tekkamanninja/opensbi -b allwinner_d1
@@ -48,8 +49,26 @@ Deveice Drivers --->
     [*] Poll for broken card detection case
 ----------
 $ make CROSS_COMPILE=riscv64-linux-gnu- ARCH=riscv u-boot.bin u-boot.dtb
-$ popd
 
+- Build u-boot.toc1
+$ vi toc1.cfg
+----------
+[opensbi]
+file = fw_dynamic.bin
+addr = 0x40000000
+[dtb]
+file = u-boot.dtb
+addr = 0x44000000
+[u-boot]
+file = u-boot.bin
+addr = 0x4a000000
+----------
+$ cp ../opensbi/build/platform/generic/firmware/fw_dynamic.bin .
+$ tools/mkimage -T sunxi_toc1 -d toc1.cfg  u-boot.toc1
+
+- Flash u-boot.toc1 to SD card
+$ sudo dd if=u-boot.toc1 of=/dev/sdc1 bs=512 seek=32800
+$ popd
 ```
 
 ## Assembly
