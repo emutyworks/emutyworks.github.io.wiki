@@ -104,10 +104,11 @@ $ mkdir -p /mnt/p2 /mnt/p3 /mnt/p4
 $ sudo mount /dev/loop8p2 /mnt/p2
 $ sudo mount /dev/loop8p3 /mnt/p3
 $ sudo mount /dev/loop8p4 /mnt/p4
-$ sudo tar xpjfv  ubuntu_2104_devterm_d1_EFI.tar.bz2 -C /mnt/p2
-$ sudo tar xpjfv  ubuntu_2104_devterm_d1_boot.tar.bz2  -C /mnt/p3
-$ sudo tar xpjfv ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2  -C /mnt/p4
+$ sudo tar xpjfv ubuntu_2104_devterm_d1_EFI.tar.bz2 -C /mnt/p2
+$ sudo tar xpjfv ubuntu_2104_devterm_d1_boot.tar.bz2 -C /mnt/p3
+$ sudo tar xpjfv ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2 -C /mnt/p4
 
+- Chroot part
 $ sudo mount /dev/loop8p3 /mnt/p4/boot
 $ cd /mnt/p4
 $ sudo mount --bind /dev dev/
@@ -127,4 +128,11 @@ $ vi /etc/apt/sources.list
 $ apt update
 $ apt-get dist-upgrade
 
+$ apt update
+$ apt install mesa-utils libgl1-mesa-glx libglx-mesa0 libgles2-mesa libegl-mesa0
+$ apt install xterm cmus alsamixergui qutebrowser elinks vim emacs tilde bc gnuplot dosbox chocolate-doom gimp xfig xpdf xaos x11-apps gkrellm imagemagick inkscape
+$ apt remove multipath-tools
+
+$ useradd -m cpi
+$ usermod -a -G adm,dialout,cdrom,floppy,sudo,audio,dip,video,plugdev,netdev,lxd,pulse,pulse-access cpi
 ```
