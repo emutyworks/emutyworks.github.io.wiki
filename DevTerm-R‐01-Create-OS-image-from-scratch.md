@@ -11,22 +11,15 @@
 $ sudo apt update
 $ sudo apt install gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu
 $ sudo apt install qemu-user-static
-$ sudo apt install make
 $ sudo apt install build-essential
-$ sudo apt install bison flex
+$ sudo apt install bison flex swig python3-dev libssl-dev bzip2
 $ sudo apt install libncurses5-dev libncursesw5-dev
-$ sudo apt install swig
-$ sudo apt install python3-dev libssl-dev
-
+   
 - SPL(Boot0)
 $ git clone https://github.com/smaeul/sun20i_d1_spl
 $ pushd sun20i_d1_spl
 $ git checkout origin/mainline
 $ make CROSS_COMPILE=riscv64-linux-gnu- p=sun20iw1p1 mmc
-
-- Flash to SD card
-$ sudo fdisk -l
-$ sudo dd if=nboot/boot0_sdcard_sun20iw1p1.bin of=/dev/sdc1 bs=512 seek=16
 $ popd
 
 - OpenSBI
@@ -62,9 +55,6 @@ addr = 0x4a000000
 ----------
 $ cp ../opensbi/build/platform/generic/firmware/fw_dynamic.bin .
 $ tools/mkimage -T sunxi_toc1 -d toc1.cfg u-boot.toc1
-
-- Flash u-boot.toc1 to SD card
-$ sudo dd if=u-boot.toc1 of=/dev/sdc1 bs=512 seek=32800
 $ popd
 
 - Create disk image file
@@ -81,11 +71,11 @@ disk.img4       1320960 33554431 32233472 15.4G 83 Linux
 
 $ sudo losetup --show -f -P disk.img
 ----------
-/dev/loop6
+/dev/loop3
 ----------
-$ sudo mkfs.vfat /dev/loop6p2
-$ sudo mkfs.ext4 /dev/loop6p3
-$ sudo mkfs.ext4 /dev/loop6p4
+$ sudo mkfs.vfat /dev/loop3p2
+$ sudo mkfs.ext4 /dev/loop3p3
+$ sudo mkfs.ext4 /dev/loop3p4
 
 - Download this file
 ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2
@@ -98,18 +88,21 @@ https://mega.nz/file/kNUBRBIB#NsPzKTDWbfBSTth7-eVz9gPjeaEdYnP7PfuYGz28cOk
 - Make alpha os image
 $ sudo losetup --show -f -P disk.img
 ----------
-/dev/loop8
+/dev/loop4
 ----------
+$ sudo dd if=sun20i_d1_spl/nboot/boot0_sdcard_sun20iw1p1.bin of=/dev/loop4 bs=512 seek=16
+$ sudo dd if=u-boot/u-boot.toc1 of=/dev/loop4 bs=512 seek=32800
+
 $ sudo mkdir -p /mnt/p2 /mnt/p3 /mnt/p4
-$ sudo mount /dev/loop8p2 /mnt/p2
-$ sudo mount /dev/loop8p3 /mnt/p3
-$ sudo mount /dev/loop8p4 /mnt/p4
+$ sudo mount /dev/loop4p2 /mnt/p2
+$ sudo mount /dev/loop4p3 /mnt/p3
+$ sudo mount /dev/loop4p4 /mnt/p4
 $ sudo tar xpjfv ubuntu_2104_devterm_d1_EFI.tar.bz2 -C /mnt/p2
 $ sudo tar xpjfv ubuntu_2104_devterm_d1_boot.tar.bz2 -C /mnt/p3
 $ sudo tar xpjfv ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2 -C /mnt/p4
 
 - Chroot part
-$ sudo mount /dev/loop8p3 /mnt/p4/boot
+$ sudo mount /dev/loop4p3 /mnt/p4/boot
 $ cd /mnt/p4
 $ sudo mount --bind /dev dev/
 $ sudo mount --bind /sys sys/
@@ -135,4 +128,68 @@ $ apt remove multipath-tools
 
 $ useradd -m cpi
 $ usermod -a -G adm,dialout,cdrom,floppy,sudo,audio,dip,video,plugdev,netdev,lxd,pulse,pulse-access cpi
+
+$ wget https://github.com/clockworkpi/DevTerm/blob/main/Code/R01/d1_twm.tar.bz2?raw=true
+$ tar xpjfv d1_twm.tar.bz2 -C /home/cpi
+$ chown -R cpi:cpi /home/cpi
+
+$ vi /etc/X11/xorg.conf.d/10-d1.conf
+----------
+Section "Device" 
+        Identifier "FBDEV" 
+        Driver "fbdev" 
+        Option "fbdev" "/dev/fb0" 
+        Option "Rotate" "cw" 
+        Option          "SwapbuffersWait" "true" 
+EndSection 
+ 
+Section "Screen" 
+        Identifier "Screen0" 
+        Device "FBDEV" 
+        DefaultDepth 24 
+ 
+        Subsection "Display" 
+                Depth 24 
+                Modes "1280x480" "480x1280" 
+        EndSubsection 
+ 
+EndSection
+----------
+
+$ sudo systemctl mask apt-daily.service apt-daily-upgrade.service
+$ sudo systemctl disable apt-daily.service apt-daily-upgrade.service
+$ sudo systemctl disable apt-daily.timer apt-daily-upgrade.timer
+$ sudo systemctl disable NetworkManager-wait-online.service
+$ sudo systemctl disable systemd-random-seed.service
+$ sudo systemctl disable  e2scrub_reap.service
+$ sudo systemctl disable systemd-networkd-wait-online.service
+$ sudo systemctl disable lvm2-monitor.service
+$ sudo systemctl disable snapd.seeded.service
+$ sudo systemctl disable pppd-dns.service
+$ sudo systemctl disable avahi-daemon.service
+$ sudo systemctl disable ModemManager.service
+$ sudo systemctl disable apport.service
+$ sudo systemctl mask apport.service
+$ sudo systemctl disable accounts-daemon.service
+$ sudo systemctl mask accounts-daemon.service
+$ sudo systemctl disable udisks2.service
+
+$ curl https://raw.githubusercontent.com/clockworkpi/apt/main/debian/KEY.gpg | sudo tee /etc/apt/trusted.gpg.d/clockworkpi.asc
+$ echo "deb https://raw.githubusercontent.com/clockworkpi/apt/main/debian/ stable main" | sudo tee /etc/apt/sources.list.d/clockworkpi.list
+$ apt update
+$ apt install devterm-audio-patch devterm-backlight-cpi devterm-keyboard-firmware devterm-thermal-printer devterm-thermal-printer-cups devterm-wiringpi-cpi
+
+$ exit
+$ cd
+$ sudo umount /mnt/p4/dev/pts
+$ sudo umount -l /mnt/p4/dev/
+$ sudo umount /mnt/p4/proc
+$ sudo umount /mnt/p4/sys
+$ sudo umount /mnt/p4/boot
+$ sudo umount /mnt/p3
+$ sudo umount /mnt/p2
+$ sudo umount -l /mnt/p4
+$ sudo losetup -D /dev/loop4
+
+
 ```
