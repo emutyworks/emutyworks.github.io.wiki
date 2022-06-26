@@ -108,5 +108,23 @@ $ sudo tar xpjfv  ubuntu_2104_devterm_d1_EFI.tar.bz2 -C /mnt/p2
 $ sudo tar xpjfv  ubuntu_2104_devterm_d1_boot.tar.bz2  -C /mnt/p3
 $ sudo tar xpjfv ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2  -C /mnt/p4
 
+$ sudo mount /dev/loop8p3 /mnt/p4/boot
+$ cd /mnt/p4
+$ sudo mount --bind /dev dev/
+$ sudo mount --bind /sys sys/
+$ sudo mount --bind /proc proc/
+$ sudo mount --bind /dev/pts dev/pts
+$ sudo chroot .
+
+$ touch /etc/cloud/cloud-init.disabled
+$ apt remove update-notifier-common
+$ apt-get update && apt-get purge needrestart
+
+$ vi /etc/apt/sources.list
+----------
+**replace all "hirsute" to "devel"
+----------
+$ apt update
+$ apt-get dist-upgrade
 
 ```
