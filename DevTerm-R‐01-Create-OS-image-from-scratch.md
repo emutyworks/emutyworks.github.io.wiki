@@ -9,7 +9,7 @@
 
 - Prepare
 $ sudo apt update
-$ sudo apt install -y gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu
+$ sudo apt install -y gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu qemu-user-static
 $ sudo apt install -y build-essential bison flex swig python3-dev libssl-dev bzip2 libncurses5-dev libncursesw5-dev
 
 - SPL(Boot0)
@@ -54,6 +54,14 @@ $ cp ../opensbi/build/platform/generic/firmware/fw_dynamic.bin .
 $ tools/mkimage -T sunxi_toc1 -d toc1.cfg u-boot.toc1
 $ popd
 
+- Download this file
+ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2
+https://mega.nz/file/IQFlWZKL#_ERlz3GXoUgxsIoaLHK8oQ2A6SNFcHhZpS2tF3N6RaQ
+ubuntu_2104_devterm_d1_boot.tar.bz2
+https://mega.nz/file/NEsV1SRQ#FexV7wJhiUQKLcfBol4bB5m8UsX1O5qWet8geONclY4
+ubuntu_2104_devterm_d1_EFI.tar.bz2
+https://mega.nz/file/kNUBRBIB#NsPzKTDWbfBSTth7-eVz9gPjeaEdYnP7PfuYGz28cOk
+
 - Create disk image file
 $ MEGA=16777216
 $ dd if=/dev/zero bs=$MEGA count=1024 of=disk.img
@@ -74,32 +82,20 @@ $ sudo mkfs.vfat /dev/loop3p2
 $ sudo mkfs.ext4 /dev/loop3p3
 $ sudo mkfs.ext4 /dev/loop3p4
 
-- Download this file
-ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2
-https://mega.nz/file/IQFlWZKL#_ERlz3GXoUgxsIoaLHK8oQ2A6SNFcHhZpS2tF3N6RaQ
-ubuntu_2104_devterm_d1_boot.tar.bz2
-https://mega.nz/file/NEsV1SRQ#FexV7wJhiUQKLcfBol4bB5m8UsX1O5qWet8geONclY4
-ubuntu_2104_devterm_d1_EFI.tar.bz2
-https://mega.nz/file/kNUBRBIB#NsPzKTDWbfBSTth7-eVz9gPjeaEdYnP7PfuYGz28cOk
-
 - Make alpha os image
-$ sudo losetup --show -f -P disk.img
-----------
-/dev/loop4
-----------
-$ sudo dd if=sun20i_d1_spl/nboot/boot0_sdcard_sun20iw1p1.bin of=/dev/loop4 bs=512 seek=16
-$ sudo dd if=u-boot/u-boot.toc1 of=/dev/loop4 bs=512 seek=32800
+$ sudo dd if=sun20i_d1_spl/nboot/boot0_sdcard_sun20iw1p1.bin of=/dev/loop3 bs=512 seek=16
+$ sudo dd if=u-boot/u-boot.toc1 of=/dev/loop3 bs=512 seek=32800
 
 $ sudo mkdir -p /mnt/p2 /mnt/p3 /mnt/p4
-$ sudo mount /dev/loop4p2 /mnt/p2
-$ sudo mount /dev/loop4p3 /mnt/p3
-$ sudo mount /dev/loop4p4 /mnt/p4
+$ sudo mount /dev/loop3p2 /mnt/p2
+$ sudo mount /dev/loop3p3 /mnt/p3
+$ sudo mount /dev/loop3p4 /mnt/p4
 $ sudo tar xpjfv ubuntu_2104_devterm_d1_EFI.tar.bz2 -C /mnt/p2
 $ sudo tar xpjfv ubuntu_2104_devterm_d1_boot.tar.bz2 -C /mnt/p3
 $ sudo tar xpjfv ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2 -C /mnt/p4
 
 - Chroot part
-$ sudo mount /dev/loop4p3 /mnt/p4/boot
+$ sudo mount /dev/loop3p3 /mnt/p4/boot
 $ cd /mnt/p4
 $ sudo mount --bind /dev dev/
 $ sudo mount --bind /sys sys/
