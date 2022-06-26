@@ -100,7 +100,7 @@ $ sudo losetup --show -f -P disk.img
 ----------
 /dev/loop8
 ----------
-$ mkdir -p /mnt/p2 /mnt/p3 /mnt/p4
+$ sudo mkdir -p /mnt/p2 /mnt/p3 /mnt/p4
 $ sudo mount /dev/loop8p2 /mnt/p2
 $ sudo mount /dev/loop8p3 /mnt/p3
 $ sudo mount /dev/loop8p4 /mnt/p4
