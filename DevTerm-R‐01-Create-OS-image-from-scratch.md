@@ -2,19 +2,16 @@
 * [Create DevTerm R01 OS image from scratch](https://github.com/clockworkpi/DevTerm/wiki/Create-DevTerm-R01-OS-image-from-scratch)
 * [Architectures/RISC-V/Allwinner](https://fedoraproject.org/wiki/Architectures/RISC-V/Allwinner)
 
-**This procedure was done with "Raspberry Pi 3B + SSD + Ubuntu Server 22.04 LTS".  
+**This procedure was done with "Raspberry Pi 3B + SSD + Ubuntu Server 21.10 LTS".  
 <a href="https://twitter.com/emutyworks/status/1397814780904103940"><img src="https://pbs.twimg.com/media/E2YJE7cVoAojOiN?format=jpg&name=small" width="400"></a>  
 ```
 **This is not yet complete. I will update soon.
 
 - Prepare
 $ sudo apt update
-$ sudo apt install gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu
-$ sudo apt install qemu-user-static
-$ sudo apt install build-essential
-$ sudo apt install bison flex swig python3-dev libssl-dev bzip2
-$ sudo apt install libncurses5-dev libncursesw5-dev
-   
+$ sudo apt install -y gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu
+$ sudo apt install -y build-essential bison flex swig python3-dev libssl-dev bzip2 libncurses5-dev libncursesw5-dev
+
 - SPL(Boot0)
 $ git clone https://github.com/smaeul/sun20i_d1_spl
 $ pushd sun20i_d1_spl
