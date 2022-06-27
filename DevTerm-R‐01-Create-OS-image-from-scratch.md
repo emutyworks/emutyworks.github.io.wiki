@@ -1,12 +1,14 @@
 [[DevTerm R‐01]]
 * [Create DevTerm R01 OS image from scratch](https://github.com/clockworkpi/DevTerm/wiki/Create-DevTerm-R01-OS-image-from-scratch)
 * [Architectures/RISC-V/Allwinner](https://fedoraproject.org/wiki/Architectures/RISC-V/Allwinner)
+* [WSL2 Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10) 
+* [LxRunOffline](https://github.com/DDoSolitary/LxRunOffline)  
+[Ubuntu 21.10(lxrunoffline)](https://lxrunoffline.apphb.com/download/Ubuntu/impish)
+* [balenaEtcher](https://www.balena.io/etcher/)
 
-**This procedure was done with "Raspberry Pi 3B + SSD + Ubuntu Server 21.10 LTS".  
-<a href="https://twitter.com/emutyworks/status/1397814780904103940"><img src="https://pbs.twimg.com/media/E2YJE7cVoAojOiN?format=jpg&name=small" width="400"></a>  
+*This procedure was done with WSL2 (LxRunOffline/Ubuntu 21.10).  
+*This is not yet complete. I will update soon.  
 ```
-**This is not yet complete. I will update soon.
-
 - Prepare
 $ sudo apt update
 $ sudo apt install -y gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu qemu-user-static
@@ -64,7 +66,7 @@ https://mega.nz/file/kNUBRBIB#NsPzKTDWbfBSTth7-eVz9gPjeaEdYnP7PfuYGz28cOk
 
 - Create disk image file
 $ MEGA=16777216
-$ dd if=/dev/zero bs=$MEGA count=1024 of=disk.img
+$ sudo dd if=/dev/zero bs=$MEGA count=1024 of=disk.img
 $ echo -e "o\nn\np\n2\n69632\n319487\nn\np\n3\n319488\n1320959\nn\np\n4\n1320960\n\n\nt\n2\nc\na\n3\n\nw" | fdisk disk.img
 $ fdisk -l disk.img
 ----------
@@ -109,7 +111,7 @@ $ apt-get update && apt-get purge needrestart
 
 $ vi /etc/apt/sources.list
 ----------
-**replace all "hirsute" to "devel"
+*replace all "hirsute" to "devel"
 ----------
 $ apt update
 $ apt-get dist-upgrade
