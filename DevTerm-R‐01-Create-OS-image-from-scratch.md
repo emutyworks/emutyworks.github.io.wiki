@@ -67,8 +67,8 @@ https://mega.nz/file/kNUBRBIB#NsPzKTDWbfBSTth7-eVz9gPjeaEdYnP7PfuYGz28cOk
 - Create disk image file
 $ MEGA=16777216
 $ sudo dd if=/dev/zero bs=$MEGA count=1024 of=disk.img
-$ echo -e "o\nn\np\n2\n69632\n319487\nn\np\n3\n319488\n1320959\nn\np\n4\n1320960\n\n\nt\n2\nc\na\n3\n\nw" | fdisk disk.img
-$ fdisk -l disk.img
+$ sudo echo -e "o\nn\np\n2\n69632\n319487\nn\np\n3\n319488\n1320959\nn\np\n4\n1320960\n\n\nt\n2\nc\na\n3\n\nw" | sudo fdisk disk.img
+$ sudo fdisk -l disk.img
 ----------
 Device     Boot   Start      End  Sectors  Size Id Type
 disk.img2         69632   319487   249856  122M  c W95 FAT32 (LBA)
@@ -78,26 +78,26 @@ disk.img4       1320960 33554431 32233472 15.4G 83 Linux
 
 $ sudo losetup --show -f -P disk.img
 ----------
-/dev/loop3
+/dev/loop0
 ----------
-$ sudo mkfs.vfat /dev/loop3p2
-$ sudo mkfs.ext4 /dev/loop3p3
-$ sudo mkfs.ext4 /dev/loop3p4
+$ sudo mkfs.vfat /dev/loop0p2
+$ sudo mkfs.ext4 /dev/loop0p3
+$ sudo mkfs.ext4 /dev/loop0p4
 
 - Make alpha os image
-$ sudo dd if=sun20i_d1_spl/nboot/boot0_sdcard_sun20iw1p1.bin of=/dev/loop3 bs=512 seek=16
-$ sudo dd if=u-boot/u-boot.toc1 of=/dev/loop3 bs=512 seek=32800
+$ sudo dd if=sun20i_d1_spl/nboot/boot0_sdcard_sun20iw1p1.bin of=/dev/loop0 bs=512 seek=16
+$ sudo dd if=u-boot/u-boot.toc1 of=/dev/loop0 bs=512 seek=32800
 
 $ sudo mkdir -p /mnt/p2 /mnt/p3 /mnt/p4
-$ sudo mount /dev/loop3p2 /mnt/p2
-$ sudo mount /dev/loop3p3 /mnt/p3
-$ sudo mount /dev/loop3p4 /mnt/p4
+$ sudo mount /dev/loop0p2 /mnt/p2
+$ sudo mount /dev/loop0p3 /mnt/p3
+$ sudo mount /dev/loop0p4 /mnt/p4
 $ sudo tar xpjfv ubuntu_2104_devterm_d1_EFI.tar.bz2 -C /mnt/p2
 $ sudo tar xpjfv ubuntu_2104_devterm_d1_boot.tar.bz2 -C /mnt/p3
 $ sudo tar xpjfv ubuntu-21.04-preinstalled-server-riscv64+unmatched_rootfs.tar.bz2 -C /mnt/p4
 
 - Chroot part
-$ sudo mount /dev/loop3p3 /mnt/p4/boot
+$ sudo mount /dev/loop0p3 /mnt/p4/boot
 $ cd /mnt/p4
 $ sudo mount --bind /dev dev/
 $ sudo mount --bind /sys sys/
