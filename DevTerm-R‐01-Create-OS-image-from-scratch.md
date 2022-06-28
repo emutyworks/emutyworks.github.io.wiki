@@ -6,6 +6,7 @@
 [Ubuntu 21.10(lxrunoffline)](https://lxrunoffline.apphb.com/download/Ubuntu/impish)
 * [balenaEtcher](https://www.balena.io/etcher/)
 
+<a target="_blank" href="https://twitter.com/emutyworks/status/1541733571450179584"><img src="https://pbs.twimg.com/media/FWVV7-nUEAE9zfP?format=jpg&name=small" width="400"></a> 
 ```
 *This procedure was done with WSL2 (LxRunOffline/Ubuntu 21.10).
 
