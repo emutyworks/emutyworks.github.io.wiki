@@ -199,5 +199,5 @@ $ cd ~
 $ sudo umount /mnt/p3
 $ sudo losetup -D /dev/loop1
 
-- Please flash "disk.img" to Micro SD Card with balenaEtcher.
+*Please flash "disk.img" to Micro SD Card with balenaEtcher.
 ```
