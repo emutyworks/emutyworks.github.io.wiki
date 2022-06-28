@@ -6,8 +6,9 @@
 [Ubuntu 21.10(lxrunoffline)](https://lxrunoffline.apphb.com/download/Ubuntu/impish)
 * [balenaEtcher](https://www.balena.io/etcher/)
 
-*This procedure was done with WSL2 (LxRunOffline/Ubuntu 21.10).  
 ```
+*This procedure was done with WSL2 (LxRunOffline/Ubuntu 21.10).
+
 - Prepare
 $ sudo apt update
 $ sudo apt install -y gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu qemu-user-static
