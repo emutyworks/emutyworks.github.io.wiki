@@ -186,7 +186,7 @@ $ sudo umount /mnt/p2
 $ sudo umount /mnt/p4
 $ sudo losetup -D /dev/loop0
 
-- Copy "extlinux.conf.cpi.bak" to "extlinux.conf".
+- Copy "extlinux.conf.cpi.bak" to "extlinux.conf"
 $ sudo losetup --show -f -P disk.img
 ----------
 /dev/loop1
