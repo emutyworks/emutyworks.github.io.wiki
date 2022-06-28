@@ -7,7 +7,6 @@
 * [balenaEtcher](https://www.balena.io/etcher/)
 
 *This procedure was done with WSL2 (LxRunOffline/Ubuntu 21.10).  
-*This is not yet complete. I will update soon.  
 ```
 - Prepare
 $ sudo apt update
@@ -130,24 +129,23 @@ $ chown -R cpi:cpi /home/cpi
 
 $ vi /etc/X11/xorg.conf.d/10-d1.conf
 ----------
-Section "Device" 
-        Identifier "FBDEV" 
-        Driver "fbdev" 
-        Option "fbdev" "/dev/fb0" 
-        Option "Rotate" "cw" 
-        Option          "SwapbuffersWait" "true" 
-EndSection 
- 
-Section "Screen" 
-        Identifier "Screen0" 
-        Device "FBDEV" 
-        DefaultDepth 24 
- 
-        Subsection "Display" 
-                Depth 24 
-                Modes "1280x480" "480x1280" 
-        EndSubsection 
- 
+Section "Device"
+  Identifier "FBDEV"
+  Driver "fbdev"
+  Option "fbdev" "/dev/fb0"
+  Option "Rotate" "cw"
+  Option "SwapbuffersWait" "true"
+EndSection
+
+Section "Screen"
+  Identifier "Screen0"
+  Device "FBDEV"
+  DefaultDepth 24
+
+  Subsection "Display"
+    Depth 24
+    Modes "1280x480" "480x1280"
+  EndSubsection
 EndSection
 ----------
 
@@ -183,8 +181,22 @@ $ sudo umount /mnt/p4/sys
 $ sudo umount /mnt/p4/boot
 $ sudo umount /mnt/p3
 $ sudo umount /mnt/p2
-$ sudo umount -l /mnt/p4
-$ sudo losetup -D /dev/loop4
+$ sudo umount /mnt/p4
+$ sudo losetup -D /dev/loop0
 
+- Copy "extlinux.conf.cpi.bak" to "extlinux.conf".
+$ sudo losetup --show -f -P disk.img
+----------
+/dev/loop1
+----------
+$ sudo mount /dev/loop1p3 /mnt/p3
+$ cd /mnt/p3/extlinux
+$ sudo cp extlinux.conf extlinux.conf.org
+$ sudo cp extlinux.conf.cpi.bak extlinux.conf
+$ cd ~
+$ sudo umount /mnt/p3
+$ sudo losetup -D /dev/loop1
+
+- Please flash "disk.img" to Micro SD Card with balenaEtcher.
 
 ```
