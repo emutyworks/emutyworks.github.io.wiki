@@ -7,6 +7,8 @@ Editor to create Sprite/Tile data for Game Boy.
 This is a game for Game Boy Color that I am currently developing in Assembly language. 
 * [Learning GB Programming](https://github.com/emutyworks/Learning-GB-Programming/wiki)   
 Learning Game Boy programming step by step. Let's start game programming with Assembly language.
+* [DevTerm R-01](https://github.com/emutyworks/DevTerm-R01/wiki)  
+DevTerm R-01 is the world's first 64-bit RISC-V portable terminal.
 
 ## My Project
 * [Learning PICO-8](https://github.com/emutyworks/Learning-PICO-8/wiki)  
