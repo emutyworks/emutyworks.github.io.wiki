@@ -1,1 +1,1 @@
-This page has moved to https://github.com/emutyworks/DevTerm-R01/wiki/Create-OS-image-from-scratch
+This page has moved to https://github.com/emutyworks/DevTerm-R01/wiki/Create-OS-image-from-scratch-(Ubuntu)
