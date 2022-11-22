@@ -1,0 +1,2 @@
+* [M5Stack BASIC Kit](https://docs.m5stack.com/en/core/basic)  
+M5Stack BASIC Kit, like its namesake, is a starter kit among the M5Stack development kit series. It’s a modular, stackable, scalable, and portable device which is powered with an ESP-32 core, which makes it open source, low cost, full-function, and easy for developers to handle new product development on all stages including circuit design, PCB design, software, mold design and production.
