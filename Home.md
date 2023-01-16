@@ -1,12 +1,12 @@
 Welcome to the emutyworks wiki!
 
 ## Main Project
-* [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)  
-Editor to create Sprite/Tile data for Game Boy.
 * [Learning GB Programming: Car Game](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game)  
 This is a game for Game Boy Color that I am currently developing in Assembly language. 
 * [Learning GB Programming](https://github.com/emutyworks/Learning-GB-Programming/wiki)   
 Learning Game Boy programming step by step. Let's start game programming with Assembly language.
+* [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)  
+Editor to create Sprite/Tile data for Game Boy.
 * [DevTerm R-01](https://github.com/emutyworks/DevTerm-R01/wiki)  
 DevTerm R-01 is the world's first 64-bit RISC-V portable terminal.
 
