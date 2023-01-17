@@ -8,6 +8,10 @@ A fully open source & customizable E-Ink watch.
 https://www.crowdsupply.com/sqfmi/watchy/updates/assembly-guide-and-support-resources
 * [Getting Started](https://watchy.sqfmi.com/docs/getting-started/)
 
+## Available now with Watchy Lib v1.4.6!
+https://github.com/sqfmi/watchy  
+<a href="https://twitter.com/emutyworks/status/1615308556244512768"><img src="https://pbs.twimg.com/media/Fmq6f7IaUAQQPpk?format=jpg&name=medium" width="500"></a>  
+
 ## GB - Watchy CNC Anodized Aluminum Case
 https://shop.sqfmi.com/products/gb-watchy-cnc-anodized-aluminum-case
 
