@@ -7,8 +7,6 @@ This is a game for Game Boy Color that I am currently developing in Assembly lan
 Learning Game Boy programming step by step. Let's start game programming with Assembly language.
 * [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)  
 Editor to create Sprite/Tile data for Game Boy.
-* [DevTerm R-01](https://github.com/emutyworks/DevTerm-R01/wiki)  
-DevTerm R-01 is the world's first 64-bit RISC-V portable terminal.
 
 ## My Project
 * [Learning PICO-8](https://github.com/emutyworks/Learning-PICO-8/wiki)  
@@ -21,3 +19,5 @@ Arduboy Web-based bitmap editor.
 Learning PicoSystem game development step by step.
 * [Learning Raspberry Pi Pico](https://github.com/emutyworks/LearningRaspberryPiPico/wiki)  
 Learning Raspberry Pi Pico C++ programming step by step.
+* [DevTerm R-01](https://github.com/emutyworks/DevTerm-R01/wiki)  
+DevTerm R-01 is the world's first 64-bit RISC-V portable terminal.
