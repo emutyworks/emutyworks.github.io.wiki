@@ -5,6 +5,8 @@ Welcome to the emutyworks wiki!
 This is a game for Game Boy Color that I am currently developing in Assembly language. 
 * [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.
+* [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
+This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 * [Learning GB Programming](https://github.com/emutyworks/Learning-GB-Programming/wiki)   
 Learning Game Boy programming step by step. Let's start game programming with Assembly language.
 * [GBPixelEditor](https://github.com/emutyworks/GBPixelEditor/wiki)  
