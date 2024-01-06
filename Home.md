@@ -5,6 +5,8 @@ Welcome to the emutyworks wiki!
 This is a Game Boy game currently developing in Assembly language.
 * [SoundDriver](https://github.com/emutyworks/Learning-GB-Programming/wiki/SoundDriver)  
 Sound driver for Game Boy developed in Assembly language. (Generate sound data from DefleMask .DMF file)  
+* [SoundEditor](https://github.com/emutyworks/Learning-GB-Programming/wiki/SoundEditor)  
+This is a tool to check the sound parameters to set in assembly code.  
 * [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.
 * [RunLengthEncodeDecode](https://github.com/emutyworks/Learning-GB-Programming/wiki/RunLengthEncodeDecode)  
